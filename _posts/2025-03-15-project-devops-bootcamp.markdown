@@ -2,7 +2,7 @@
 layout: posts
 title:  "Devops Bootcamp"
 date:   2025-03-15 12:00:00 +0000
-tags: ["react", "terraform", "kubernetes", "nodejs", "javascript", "devops"]
+tags: ["nodejs", "kubernetes", "devops", "terraform", "react", "javascript"]
 author_profile: true
 author: Michael Palmer
 categories: work
